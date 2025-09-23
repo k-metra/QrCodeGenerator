@@ -11,9 +11,9 @@ def format_string(string):
         return string
 
         ''' if not string.startswith("https://") or not string.startswith("http://"):
-        string = "https://" + string
+        string = "https://" + string'''
 
-    return string'''
+    return string
 
 def format_filename(filename):
     if not filename.endswith(".png") and not filename.endswith(".jpg"):
